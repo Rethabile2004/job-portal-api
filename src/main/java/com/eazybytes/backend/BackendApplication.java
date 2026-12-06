@@ -3,11 +3,10 @@ package com.eazybytes.backend;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 @SpringBootApplication
-public class BackendApplication {
+public class
+BackendApplication {
     public static void main(String[] args) {
-        SpringApplication.run(BackendApplication.class,args);
+        SpringApplication.run(BackendApplication.class, args);
     }
 }
