@@ -1,20 +1,28 @@
 package com.easybytes.jobportal.company.controller;
 
+import com.easybytes.jobportal.company.dto.CompanyDto;
+import com.easybytes.jobportal.company.entity.Company;
+import com.easybytes.jobportal.company.service.ICompanyService;
+import lombok.RequiredArgsConstructor;
+import org.apache.coyote.Response;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.servlet.function.EntityResponse;
+
+import java.util.List;
 
 @RestController
 @RequestMapping("/companies")
+@RequiredArgsConstructor 
 public class CompanyController {
-    @GetMapping(version = "1.0")
-    public ResponseEntity<String> get() {
-        return ResponseEntity.ok().body("Hello from version 1");
+    private final ICompanyService companyService;
+
+    @GetMapping
+    public ResponseEntity<List<CompanyDto>> getAll() {
+        List<CompanyDto> companies = companyService.getAll();
+        return ResponseEntity.ok(companies);
     }
 
-    @GetMapping(version = "2.0")
-    public ResponseEntity<String> get2() {
-        return ResponseEntity.ok().body("Hello from version 2");
-    }
 }
