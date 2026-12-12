@@ -1,15 +1,12 @@
-package com.easybytes.jobportal.company.controller;
+package com.backend.jobportal.company.controller;
 
-import com.easybytes.jobportal.company.dto.CompanyDto;
-import com.easybytes.jobportal.company.entity.Company;
-import com.easybytes.jobportal.company.service.ICompanyService;
+import com.backend.jobportal.dto.CompanyDto;
+import com.backend.jobportal.company.service.ICompanyService;
 import lombok.RequiredArgsConstructor;
-import org.apache.coyote.Response;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
-import org.springframework.web.servlet.function.EntityResponse;
 
 import java.util.List;
 

@@ -1,4 +1,4 @@
-package com.easybytes.jobportal.company.entity;
+package com.backend.jobportal.entity;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

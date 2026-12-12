@@ -1,4 +1,4 @@
-package com.easybytes.jobportal.company.dto;
+package com.backend.jobportal.dto;
 
 import java.math.BigDecimal;
 import java.time.Instant;
