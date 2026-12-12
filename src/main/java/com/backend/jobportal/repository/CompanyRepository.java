@@ -1,7 +1,7 @@
-package com.easybytes.jobportal.company.repository;
+package com.backend.jobportal.repository;
 
 
-import com.easybytes.jobportal.company.entity.Company;
+import com.backend.jobportal.entity.Company;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

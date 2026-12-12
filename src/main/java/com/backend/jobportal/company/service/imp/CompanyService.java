@@ -1,10 +1,9 @@
-package com.easybytes.jobportal.company.service.imp;
+package com.backend.jobportal.company.service.imp;
 
-import com.easybytes.jobportal.company.dto.CompanyDto;
-import com.easybytes.jobportal.company.entity.Company;
-import com.easybytes.jobportal.company.repository.CompanyRepository;
-import com.easybytes.jobportal.company.service.ICompanyService;
-import lombok.NoArgsConstructor;
+import com.backend.jobportal.dto.CompanyDto;
+import com.backend.jobportal.entity.Company;
+import com.backend.jobportal.repository.CompanyRepository;
+import com.backend.jobportal.company.service.ICompanyService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
