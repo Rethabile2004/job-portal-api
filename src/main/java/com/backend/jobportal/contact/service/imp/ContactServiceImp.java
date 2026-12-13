@@ -19,14 +19,16 @@ public class ContactServiceImp implements IContactService {
     public boolean saveContact(ContactRequestDto contactRequestDto) {
         boolean isSaved = false;
         Contact contact = repository.save(mapContact(contactRequestDto));
+        System.out.println(contactRequestDto.email());
+        System.out.println(contactRequestDto.email());
         if (contact != null && contact.getId() != null) {
-            isSaved=true;
+            isSaved = true;
         }
         return isSaved;
     }
     private Contact mapContact(ContactRequestDto contactRequestDto){
         Contact contact = new Contact();
-        BeanUtils.copyProperties(contact, contact);
+        BeanUtils.copyProperties(contactRequestDto, contact);
         contact.setCreatedAt(Instant.now());
         contact.setCreatedBy("System");
         contact.setStatus("NEW");
