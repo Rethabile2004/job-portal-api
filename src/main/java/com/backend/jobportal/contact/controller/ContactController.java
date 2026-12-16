@@ -17,7 +17,7 @@ import org.springframework.web.bind.annotation.*;
 public class ContactController {
     private final IContactService service;
 
-    @PostMapping(version = "1.0")
+    @PostMapping(version = "1.0",path = "/public")
     public ResponseEntity<String> addContact(@RequestBody ContactRequestDto contactRequestDto) {
         boolean isSaved = service.saveContact(contactRequestDto);
         if(isSaved){

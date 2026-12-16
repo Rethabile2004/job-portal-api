@@ -16,7 +16,7 @@ import java.util.List;
 public class CompanyController {
     private final ICompanyService companyService;
 
-    @GetMapping
+    @GetMapping(path="/public")
     public ResponseEntity<List<CompanyDto>> getAll() {
         List<CompanyDto> companies = companyService.getAll();
         return ResponseEntity.ok(companies);
