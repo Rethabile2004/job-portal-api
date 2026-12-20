@@ -4,8 +4,16 @@ import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.security.authentication.AuthenticationManager;
+import org.springframework.security.authentication.ProviderManager;
+import org.springframework.security.authentication.dao.DaoAuthenticationProvider;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
+import org.springframework.security.core.userdetails.User;
+import org.springframework.security.core.userdetails.UserDetailsService;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.provisioning.InMemoryUserDetailsManager;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
@@ -37,20 +45,44 @@ public class JobPortalSecurityConfig {
                     securedPaths.forEach(path -> requests.requestMatchers(path).authenticated());
                     requests.anyRequest().denyAll();
                 })
-//                            requests.requestMatchers("/api/companies/public").permitAll()
-//                            .requestMatchers("/api/contacts/public").permitAll())
-//                            requests.requestMatchers(RegexRequestMatcher.regexMatcher(".*public$")).permitAll()
-//                                    .requestMatchers("/api/swagger-ui.html",
-//                                            "/swagger-ui/**",
-//                                            "/api/v3/api-docs/**",
-//                                            "/swagger-resources/**",
-//                                            "/swagger-ui.html",
-//                                            "/webjars/**").permitAll())
-                .formLogin(flc -> flc.disable() )
+                .formLogin(flc -> flc.disable())
                 .httpBasic(withDefaults())
                 .build();
     }
 
+    // Hashes passwords and checks them
+    @Bean
+    public PasswordEncoder passwordEncoder() {
+        return new BCryptPasswordEncoder();
+    }
+
+    // Creates the users and keeps them in memory
+    @Bean
+    public UserDetailsService userDetailsService() {
+        var user1 = User.builder()
+                .username("madan")
+                .password(passwordEncoder().encode("madan123"))
+                .roles("USER")
+                .build();
+
+        var user2 = User.builder()
+                .username("admin")
+                .password(passwordEncoder().encode("admin123"))
+                .roles("ADMIN")
+                .build();
+
+        return new InMemoryUserDetailsManager(user1, user2);
+    }
+
+    // Loads the user and compares the password
+    @Bean
+    public AuthenticationManager authenticationManager() {
+        var authenticationProvider = new DaoAuthenticationProvider(userDetailsService());
+        authenticationProvider.setPasswordEncoder(passwordEncoder());
+        return new ProviderManager(authenticationProvider);
+    }
+
+    // Allows the frontend on localhost:5173 to call this API
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration config = new CorsConfiguration();
