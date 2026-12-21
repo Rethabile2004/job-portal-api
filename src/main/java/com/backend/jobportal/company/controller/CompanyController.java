@@ -18,7 +18,7 @@ public class CompanyController {
 
     @GetMapping(path="/public")
     public ResponseEntity<List<CompanyDto>> getAll() {
-        List<CompanyDto> companies = companyService.getAll();
+        List<CompanyDto> companies = companyService.findAllWithJobsByStatus();
         return ResponseEntity.ok(companies);
     }
 

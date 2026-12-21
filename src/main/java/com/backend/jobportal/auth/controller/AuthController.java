@@ -1,5 +1,4 @@
 package com.backend.jobportal.auth.controller;
-
 import com.backend.jobportal.constants.ApplicationConstants;
 import com.backend.jobportal.dto.LoginRequestDto;
 import com.backend.jobportal.dto.LoginResponseDto;
@@ -9,14 +8,16 @@ import com.backend.jobportal.entity.JobPortalUser;
 import com.backend.jobportal.entity.Role;
 import com.backend.jobportal.repository.JobPortalUserRepository;
 import com.backend.jobportal.repository.RoleRepository;
+import com.backend.jobportal.security.util.JwtUtil;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.BeanUtils;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import com.backend.jobportal.security.util.JwtUtil;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
+import org.springframework.security.authentication.password.CompromisedPasswordChecker;
+import org.springframework.security.authentication.password.CompromisedPasswordDecision;
 import org.springframework.security.core.AuthenticationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -24,51 +25,87 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Optional;
+
 @RestController
 @RequestMapping("/auth")
 @RequiredArgsConstructor
-public class AuthController{
-    // the entry point spring uses to verify credentials
+public class AuthController {
+
     private final AuthenticationManager authenticationManager;
-    // the handler that turns an authenticated user into a jwt string
     private final JwtUtil jwtUtil;
     private final PasswordEncoder passwordEncoder;
     private final JobPortalUserRepository jobPortalUserRepository;
     private final RoleRepository roleRepository;
+    private final CompromisedPasswordChecker compromisedPasswordChecker;
 
-    @PostMapping(value="login/public", version="0.1")
-    public ResponseEntity<LoginResponseDto> apiLogin(@RequestBody LoginRequestDto loginRequestDto){
-        try{
-// wraps the raw credentials in an authentication token and runs the real check
-            var resultAuthentication = authenticationManager.authenticate(new UsernamePasswordAuthenticationToken(loginRequestDto.username(),loginRequestDto.password()));
-// generates the jwt from the verified Authentication object
+    @PostMapping(value = "/login/public",version = "1.0")
+    public ResponseEntity<LoginResponseDto> apiLogin(@RequestBody LoginRequestDto loginRequestDto) {
+        try {
+            var resultAuthentication = authenticationManager.authenticate(new
+                    UsernamePasswordAuthenticationToken(loginRequestDto.username(),
+                    loginRequestDto.password()));
+            // Generate JWT token
             String jwtToken = jwtUtil.generateJwtToken(resultAuthentication);
-// creates an empty DTO placeholder for user details
-            var userDto=new UserDto();
-
-            return ResponseEntity.status(HttpStatus.OK).body(new LoginResponseDto(HttpStatus.OK.getReasonPhrase(),userDto,jwtToken));
-
-
-        }catch(BadCredentialsException ex){
-            return buildErrorResponse(HttpStatus.UNAUTHORIZED, "Invalid user or login");
-        }catch(AuthenticationException ex){
-            return buildErrorResponse(HttpStatus.UNAUTHORIZED, "Authentication failded");
-        }catch(Exception ex){
-            return buildErrorResponse(HttpStatus.INTERNAL_SERVER_ERROR, "An unexpected error occured");
+            var userDto = new UserDto();
+            var loggedInUser = (JobPortalUser) resultAuthentication.getPrincipal();
+            BeanUtils.copyProperties(loggedInUser, userDto);
+            userDto.setRole(loggedInUser.getRole().getName());
+            userDto.setUserId(loggedInUser.getId());
+            return ResponseEntity.status(HttpStatus.OK)
+                    .body(new LoginResponseDto(HttpStatus.OK.getReasonPhrase(),
+                            userDto, jwtToken));
+        } catch (BadCredentialsException ex) {
+            return buildErrorResponse(HttpStatus.UNAUTHORIZED,
+                    "Invalid username or password");
+        } catch (AuthenticationException ex) {
+            return buildErrorResponse(HttpStatus.UNAUTHORIZED,
+                    "Authentication failed");
+        } catch (Exception ex) {
+            return buildErrorResponse(HttpStatus.INTERNAL_SERVER_ERROR,
+                    "An unexpected error occurred");
         }
+
     }
 
-    @PostMapping(value="/register/public")
-    public ResponseEntity<?> registerUser(@RequestBody RegisterRequestDto registerRequestDto){
+    @PostMapping(value = "/register/public",version = "1.0")
+    public ResponseEntity<?> registerUser(@RequestBody RegisterRequestDto registerRequestDto) {
+        CompromisedPasswordDecision decision = compromisedPasswordChecker
+                .check(registerRequestDto.password());
+        if (decision.isCompromised()) {
+            return ResponseEntity
+                    .status(HttpStatus.BAD_REQUEST)
+                    .body(Map.of("password", "Choose a strong password"));
+        }
+        Optional<JobPortalUser> existingUser = jobPortalUserRepository.readUserByEmailOrMobileNumber
+                (registerRequestDto.email(), registerRequestDto.mobileNumber());
+        if (existingUser.isPresent()) {
+            Map<String, String> errors = new HashMap<>();
+            JobPortalUser jobPortalUser = existingUser.get();
+            if (jobPortalUser.getEmail().equalsIgnoreCase(registerRequestDto.email())) {
+                errors.put("email", "Email is already registered");
+            }
+            if (jobPortalUser.getMobileNumber().equals(registerRequestDto.mobileNumber())) {
+                errors.put("mobileNumber", "Mobile number is already registered");
+            }
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(errors);
+        }
         JobPortalUser jobPortalUser = new JobPortalUser();
-        BeanUtils.copyProperties(registerRequestDto,jobPortalUser);
+        BeanUtils.copyProperties(registerRequestDto, jobPortalUser);
         jobPortalUser.setPasswordHash(passwordEncoder.encode(registerRequestDto.password()));
-        Role role = roleRepository.findRoleByName(ApplicationConstants.ROLE_JOB_SEEKER).orElseThrow(()->new IllegalArgumentException("Role not found: "+ApplicationConstants.ROLE_JOB_SEEKER));
+        Role role = roleRepository.findRoleByName(ApplicationConstants.ROLE_JOB_SEEKER)
+                .orElseThrow(() -> new IllegalArgumentException("Role not found: " +
+                        ApplicationConstants.ROLE_JOB_SEEKER));
         jobPortalUser.setRole(role);
         jobPortalUserRepository.save(jobPortalUser);
         return ResponseEntity.status(HttpStatus.CREATED).body("User registered successfully");
     }
-    private ResponseEntity<LoginResponseDto> buildErrorResponse(HttpStatus status, String message)
-    {
-        return ResponseEntity.status(status).body(new LoginResponseDto(message,null,null));
-    }}
+    private ResponseEntity<LoginResponseDto> buildErrorResponse(HttpStatus status,
+                                                                String message) {
+        return ResponseEntity
+                .status(status)
+                .body(new LoginResponseDto(message, null, null));
+    }
+}

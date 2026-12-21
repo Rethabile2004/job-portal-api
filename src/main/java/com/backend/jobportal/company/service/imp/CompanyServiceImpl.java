@@ -1,6 +1,7 @@
 package com.backend.jobportal.company.service.imp;
 
 import com.backend.jobportal.company.service.ICompanyService;
+import com.backend.jobportal.constants.ApplicationConstants;
 import com.backend.jobportal.dto.CompanyDto;
 import com.backend.jobportal.dto.JobDto;
 import com.backend.jobportal.entity.Company;
@@ -19,8 +20,8 @@ public class CompanyServiceImpl implements ICompanyService {
     private final CompanyRepository companyRepository;
 
     @Override
-    public List<CompanyDto> getAll() {
-        List<Company> companyList =companyRepository.findAll();
+    public List<CompanyDto> findAllWithJobsByStatus() {
+        List<Company> companyList =companyRepository.findAllWithJobsByStatus(ApplicationConstants.ACTIVE_STATUS);
         return companyList.stream().map(this::transformCompanyToDto).collect(Collectors.toList());
     }
 

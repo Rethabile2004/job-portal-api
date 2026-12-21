@@ -1,6 +1,5 @@
 package com.backend.jobportal.security.filter;
 
-
 import com.backend.jobportal.constants.ApplicationConstants;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.ExpiredJwtException;
@@ -38,6 +37,7 @@ public class JwtTokenValidatorFilter extends OncePerRequestFilter {
                                     HttpServletResponse response, FilterChain filterChain)
             throws ServletException, IOException {
         String authHeader = request.getHeader(ApplicationConstants.JWT_HEADER);
+
         if (null != authHeader && authHeader.startsWith("Bearer ")) {
             try {
                 // Extract the JWT token
@@ -51,7 +51,7 @@ public class JwtTokenValidatorFilter extends OncePerRequestFilter {
                     if (null != secretKey) {
                         Claims claims = Jwts.parser().verifyWith(secretKey)
                                 .build().parseSignedClaims(jwt).getPayload();
-                        String username = String.valueOf(claims.get("username"));
+                        String username = String.valueOf(claims.get("email"));
                         String roles = String.valueOf(claims.get("roles"));
                         Authentication authentication = new
                                 UsernamePasswordAuthenticationToken(username,
@@ -71,7 +71,9 @@ public class JwtTokenValidatorFilter extends OncePerRequestFilter {
             }
         }
         filterChain.doFilter(request, response);
+
     }
+
     @Override
     protected boolean shouldNotFilter(HttpServletRequest request) {
         String path = request.getRequestURI();
