@@ -5,5 +5,5 @@ import com.backend.jobportal.dto.CompanyDto;
 import java.util.List;
 
 public interface ICompanyService {
-    List<CompanyDto> getAll();
+    List<CompanyDto> findAllWithJobsByStatus();
 }
