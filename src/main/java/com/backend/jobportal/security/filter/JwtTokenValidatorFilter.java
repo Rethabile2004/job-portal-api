@@ -1,5 +1,4 @@
 package com.backend.jobportal.security.filter;
-
 import com.backend.jobportal.constants.ApplicationConstants;
 import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.ExpiredJwtException;
