@@ -1,26 +1,25 @@
-2026-12-20T17:00:23.899+02:00  INFO 11832 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Starting JobportalApplication using Java 26.0.2.1 with PID 11832 (C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes started by erick in C:\Users\erick\Downloads\Personal\Spring\jobportal)
-2026-12-20T17:00:23.909+02:00  INFO 11832 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : No active profile set, falling back to 1 default profile: "default"
-2026-12-20T17:00:24.221+02:00  INFO 11832 --- [jobportal] [restartedMain] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file C:\Users\erick\Downloads\Personal\Spring\jobportal\compose.yml
-2026-12-20T17:00:33.953+02:00  INFO 11832 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Starting 
-2026-12-20T17:00:37.058+02:00  INFO 11832 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Started 
-2026-12-20T17:00:37.549+02:00  INFO 11832 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Waiting 
-2026-12-20T17:00:40.124+02:00  INFO 11832 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Healthy 
-2026-12-20T17:00:48.325+02:00  INFO 11832 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2026-12-20T17:00:48.339+02:00  INFO 11832 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2026-12-20T17:00:58.863+02:00  INFO 11832 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-12-20T17:00:59.293+02:00  INFO 11832 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 397 ms. Found 4 JPA repository interfaces.
-2026-12-20T17:01:08.038+02:00  INFO 11832 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
-2026-12-20T17:01:08.230+02:00  INFO 11832 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-20T17:01:08.241+02:00  INFO 11832 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-20T17:01:08.937+02:00  INFO 11832 --- [jobportal] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 20450 ms
-2026-12-20T17:01:15.465+02:00  INFO 11832 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-20T17:01:19.632+02:00  INFO 11832 --- [jobportal] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-12-20T17:01:20.393+02:00  INFO 11832 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
-2026-12-20T17:01:25.455+02:00  INFO 11832 --- [jobportal] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-12-20T17:01:25.560+02:00  INFO 11832 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-20T17:01:27.266+02:00  INFO 11832 --- [jobportal] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4bdae2d6
-2026-12-20T17:01:27.275+02:00  INFO 11832 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-20T17:01:28.381+02:00  INFO 11832 --- [jobportal] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-12-23T12:03:42.328+02:00  INFO 4420 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Starting JobportalApplication using Java 26.0.2.1 with PID 4420 (C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes started by erick in C:\Users\erick\Downloads\Personal\Spring\jobportal)
+2026-12-23T12:03:42.343+02:00  INFO 4420 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T12:03:42.752+02:00  INFO 4420 --- [jobportal] [restartedMain] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file C:\Users\erick\Downloads\Personal\Spring\jobportal\compose.yml
+2026-12-23T12:03:46.722+02:00  INFO 4420 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Starting 
+2026-12-23T12:03:49.764+02:00  INFO 4420 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Started 
+2026-12-23T12:03:49.874+02:00  INFO 4420 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Waiting 
+2026-12-23T12:03:50.395+02:00  INFO 4420 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Healthy 
+2026-12-23T12:03:59.924+02:00  INFO 4420 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-23T12:03:59.925+02:00  INFO 4420 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-23T12:04:13.987+02:00  INFO 4420 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T12:04:15.035+02:00  INFO 4420 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1001 ms. Found 4 JPA repository interfaces.
+2026-12-23T12:04:43.077+02:00  INFO 4420 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T12:04:43.147+02:00  INFO 4420 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T12:04:43.149+02:00  INFO 4420 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T12:04:43.437+02:00  INFO 4420 --- [jobportal] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 43511 ms
+2026-12-23T12:05:16.281+02:00  INFO 4420 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T12:05:18.856+02:00  INFO 4420 --- [jobportal] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@145d094b
+2026-12-23T12:05:18.894+02:00  INFO 4420 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T12:05:19.583+02:00  INFO 4420 --- [jobportal] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T12:05:22.318+02:00  INFO 4420 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T12:05:27.211+02:00  INFO 4420 --- [jobportal] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T12:05:30.802+02:00  INFO 4420 --- [jobportal] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:mysql://127.0.0.1:3600/jobportal]
 	Database driver: MySQL Connector/J
 	Database dialect: MySQLDialect
@@ -32,18 +31,180 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-12-20T17:01:41.576+02:00  INFO 11832 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-12-20T17:01:41.661+02:00  INFO 11832 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-12-20T17:01:43.574+02:00  INFO 11832 --- [jobportal] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-12-20T17:01:45.695+02:00  WARN 11832 --- [jobportal] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
-2026-12-20T17:01:45.980+02:00  INFO 11832 --- [jobportal] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
-2026-12-20T17:01:53.054+02:00  INFO 11832 --- [jobportal] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://127.0.0.1:3600/jobportal'
-2026-12-20T17:01:54.109+02:00  INFO 11832 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
-2026-12-20T17:01:54.140+02:00  INFO 11832 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Started JobportalApplication in 92.038 seconds (process running for 98.976)
-2026-12-20T17:01:54.147+02:00  WARN 11832 --- [jobportal] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
-2026-12-20T17:01:54.150+02:00  WARN 11832 --- [jobportal] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
-2026-12-20T17:12:28.531+02:00  INFO 11832 --- [jobportal] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-20T17:12:28.797+02:00  INFO 11832 --- [jobportal] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-20T17:12:28.906+02:00  INFO 11832 --- [jobportal] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-12-20T17:12:28.989+02:00  INFO 11832 --- [jobportal] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-20T17:12:29.049+02:00  INFO 11832 --- [jobportal] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-23T12:05:37.610+02:00  INFO 4420 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T12:05:37.634+02:00  INFO 4420 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:05:38.770+02:00  INFO 4420 --- [jobportal] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T12:05:39.557+02:00  WARN 4420 --- [jobportal] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes\com\backend\jobportal\auth\controller\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 5: No qualifying bean of type 'org.springframework.security.authentication.password.CompromisedPasswordChecker' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-12-23T12:05:39.559+02:00  INFO 4420 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:05:39.565+02:00  INFO 4420 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T12:05:39.609+02:00  INFO 4420 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-23T12:05:39.622+02:00  INFO 4420 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-23T12:05:39.630+02:00 ERROR 4420 --- [jobportal] [restartedMain] o.a.catalina.session.StandardManager     : Exception unloading sessions to persistent storage
+
+java.io.FileNotFoundException: C:\Users\erick\AppData\Local\Temp\703D9A427977DF62A87B9CE29C7ED991E8583D45\servlet-sessions\SESSIONS.ser (The system cannot find the path specified)
+	at java.base/java.io.FileOutputStream.open0(Native Method) ~[na:na]
+	at java.base/java.io.FileOutputStream.open(FileOutputStream.java:255) ~[na:na]
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:210) ~[na:na]
+	at java.base/java.io.FileOutputStream.<init>(FileOutputStream.java:120) ~[na:na]
+	at org.apache.catalina.session.StandardManager.unload(StandardManager.java:212) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.session.StandardManager.stopInternal(StandardManager.java:293) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4864) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1214) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1209) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:92) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:149) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:797) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1214) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ContainerBase$StopChild.call(ContainerBase.java:1209) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330) ~[na:na]
+	at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:92) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:149) ~[na:na]
+	at org.apache.catalina.core.ContainerBase.stopInternal(ContainerBase.java:797) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardService.stopInternal(StandardService.java:489) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardServer.stopInternal(StandardServer.java:916) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:241) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.startup.Tomcat.stop(Tomcat.java:462) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.boot.tomcat.TomcatWebServer.stopTomcat(TomcatWebServer.java:289) ~[spring-boot-tomcat-4.2.0.jar:4.2.0]
+	at org.springframework.boot.tomcat.TomcatWebServer.destroy(TomcatWebServer.java:362) ~[spring-boot-tomcat-4.2.0.jar:4.2.0]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:138) ~[spring-boot-web-server-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:742) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:431) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.2.0.jar:4.2.0]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1343) ~[spring-boot-4.2.0.jar:4.2.0]
+	at com.backend.jobportal.JobportalApplication.main(JobportalApplication.java:11) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:40) ~[spring-boot-devtools-4.2.0.jar:4.2.0]
+
+2026-12-23T12:05:39.681+02:00  INFO 4420 --- [jobportal] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-23T12:05:40.248+02:00 ERROR 4420 --- [jobportal] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 5 of constructor in com.backend.jobportal.auth.controller.AuthController required a bean of type 'org.springframework.security.authentication.password.CompromisedPasswordChecker' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.authentication.password.CompromisedPasswordChecker' in your configuration.
+
+2026-12-23T12:12:38.954+02:00  INFO 5960 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Starting JobportalApplication using Java 26.0.2.1 with PID 5960 (C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes started by erick in C:\Users\erick\Downloads\Personal\Spring\jobportal)
+2026-12-23T12:12:38.965+02:00  INFO 5960 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T12:12:39.221+02:00  INFO 5960 --- [jobportal] [restartedMain] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file C:\Users\erick\Downloads\Personal\Spring\jobportal\compose.yml
+2026-12-23T12:13:24.673+02:00  INFO 5960 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Starting 
+2026-12-23T12:13:26.626+02:00  INFO 5960 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Started 
+2026-12-23T12:13:26.921+02:00  INFO 5960 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Waiting 
+2026-12-23T12:13:27.507+02:00  INFO 5960 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Healthy 
+2026-12-23T12:13:37.063+02:00  INFO 5960 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-23T12:13:37.064+02:00  INFO 5960 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-23T12:13:41.166+02:00  INFO 5960 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T12:13:41.388+02:00  INFO 5960 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 178 ms. Found 4 JPA repository interfaces.
+2026-12-23T12:13:43.767+02:00  INFO 5960 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T12:13:43.810+02:00  INFO 5960 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T12:13:43.813+02:00  INFO 5960 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T12:13:43.969+02:00  INFO 5960 --- [jobportal] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6900 ms
+2026-12-23T12:13:50.988+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T12:13:52.499+02:00  INFO 5960 --- [jobportal] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T12:13:52.741+02:00  INFO 5960 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T12:13:54.579+02:00  INFO 5960 --- [jobportal] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T12:13:54.691+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T12:13:55.757+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@9b2bdb6
+2026-12-23T12:13:55.763+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T12:13:56.179+02:00  INFO 5960 --- [jobportal] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://127.0.0.1:3600/jobportal]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 26.10
+	Default catalog/schema: jobportal/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T12:13:59.643+02:00  INFO 5960 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T12:13:59.663+02:00  INFO 5960 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:13:59.728+02:00  WARN 5960 --- [jobportal] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'authController' defined in file [C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes\com\backend\jobportal\auth\controller\AuthController.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'authenticationManager' defined in class path resource [com/backend/jobportal/security/JobPortalSecurityConfig.class]: Unsatisfied dependency expressed through method 'authenticationManager' parameter 0: No qualifying bean of type 'org.springframework.security.authentication.AuthenticationProvider' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-12-23T12:13:59.730+02:00  INFO 5960 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:13:59.736+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T12:13:59.764+02:00  INFO 5960 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-23T12:13:59.769+02:00  INFO 5960 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-23T12:13:59.803+02:00  INFO 5960 --- [jobportal] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-23T12:13:59.845+02:00 ERROR 5960 --- [jobportal] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of method authenticationManager in com.backend.jobportal.security.JobPortalSecurityConfig required a bean of type 'org.springframework.security.authentication.AuthenticationProvider' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.authentication.AuthenticationProvider' in your configuration.
+
+2026-12-23T12:22:09.841+02:00  INFO 19592 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Starting JobportalApplication using Java 26.0.2.1 with PID 19592 (C:\Users\erick\Downloads\Personal\Spring\jobportal\target\classes started by erick in C:\Users\erick\Downloads\Personal\Spring\jobportal)
+2026-12-23T12:22:09.847+02:00  INFO 19592 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-23T12:22:10.101+02:00  INFO 19592 --- [jobportal] [restartedMain] .s.b.d.c.l.DockerComposeLifecycleManager : Using Docker Compose file C:\Users\erick\Downloads\Personal\Spring\jobportal\compose.yml
+2026-12-23T12:23:09.230+02:00  INFO 19592 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Starting 
+2026-12-23T12:23:11.123+02:00  INFO 19592 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Started 
+2026-12-23T12:23:11.319+02:00  INFO 19592 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Waiting 
+2026-12-23T12:23:12.066+02:00  INFO 19592 --- [jobportal] [OutputReader-stderr] o.s.boot.docker.compose.core.DockerCli   :  Container jobportaldb Healthy 
+2026-12-23T12:23:42.861+02:00  INFO 19592 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-23T12:23:42.862+02:00  INFO 19592 --- [jobportal] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-23T12:23:45.337+02:00  INFO 19592 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-23T12:23:45.523+02:00  INFO 19592 --- [jobportal] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 167 ms. Found 4 JPA repository interfaces.
+2026-12-23T12:23:47.200+02:00  INFO 19592 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-23T12:23:47.241+02:00  INFO 19592 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-23T12:23:47.242+02:00  INFO 19592 --- [jobportal] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-23T12:23:47.398+02:00  INFO 19592 --- [jobportal] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4533 ms
+2026-12-23T12:23:48.343+02:00  INFO 19592 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-23T12:23:49.274+02:00  INFO 19592 --- [jobportal] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@441b951a
+2026-12-23T12:23:49.280+02:00  INFO 19592 --- [jobportal] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-23T12:23:49.351+02:00  INFO 19592 --- [jobportal] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-23T12:23:49.773+02:00  INFO 19592 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.15.Final
+2026-12-23T12:23:51.262+02:00  INFO 19592 --- [jobportal] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-23T12:23:51.594+02:00  INFO 19592 --- [jobportal] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://127.0.0.1:3600/jobportal]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 26.10
+	Default catalog/schema: jobportal/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-23T12:23:54.930+02:00  INFO 19592 --- [jobportal] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-23T12:23:54.959+02:00  INFO 19592 --- [jobportal] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:23:55.261+02:00  INFO 19592 --- [jobportal] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-23T12:23:57.368+02:00  WARN 19592 --- [jobportal] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-23T12:23:57.551+02:00  INFO 19592 --- [jobportal] [restartedMain] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name jobPortalUsernamePwdAuthenticationProvider
+2026-12-23T12:23:59.114+02:00  INFO 19592 --- [jobportal] [restartedMain] o.s.b.h.a.H2ConsoleAutoConfiguration     : H2 console available at '/h2-console'. Database available at 'jdbc:mysql://127.0.0.1:3600/jobportal'
+2026-12-23T12:23:59.218+02:00  INFO 19592 --- [jobportal] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-23T12:23:59.234+02:00  INFO 19592 --- [jobportal] [restartedMain] c.b.jobportal.JobportalApplication       : Started JobportalApplication in 110.654 seconds (process running for 112.872)
+2026-12-23T12:23:59.242+02:00  WARN 19592 --- [jobportal] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+2026-12-23T12:23:59.243+02:00  WARN 19592 --- [jobportal] [restartedMain] o.s.core.events.SpringDocAppInitializer  : SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+2026-12-23T12:26:57.079+02:00  INFO 19592 --- [jobportal] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23T12:26:57.156+02:00  INFO 19592 --- [jobportal] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-23T12:26:57.182+02:00  INFO 19592 --- [jobportal] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-23T12:26:57.230+02:00  INFO 19592 --- [jobportal] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-23T12:26:57.270+02:00  INFO 19592 --- [jobportal] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
