@@ -1,4 +1,4 @@
-package com.backend.jobportal.contact.service.imp;
+package com.backend.jobportal.contact.service.impl;
 
 import com.backend.jobportal.constants.ApplicationConstants;
 import com.backend.jobportal.contact.service.IContactService;
@@ -6,7 +6,7 @@ import com.backend.jobportal.dto.ContactRequestDto;
 import com.backend.jobportal.dto.ContactResponseDto;
 import com.backend.jobportal.entity.Contact;
 import com.backend.jobportal.repository.ContactRepository;
-import io.jsonwebtoken.lang.Collections;
+import com.backend.jobportal.util.ApplicationUtility;
 import lombok.RequiredArgsConstructor;
 import org.springframework.beans.BeanUtils;
 import org.springframework.data.domain.Page;
@@ -14,16 +14,19 @@ import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
 
 import java.time.Instant;
 import java.util.List;
 import java.util.stream.Collectors;
 
 @Service
+@Transactional(readOnly = true)
 @RequiredArgsConstructor
-public class ContactServiceImp implements IContactService {
+public class ContactServiceImpl implements IContactService {
     private final ContactRepository repository;
 
+    @Transactional
     @Override
     public boolean saveContact(ContactRequestDto contactRequestDto) {
         boolean isSaved = false;
@@ -89,14 +92,9 @@ public class ContactServiceImp implements IContactService {
     }
 
     @Override
+    @Transactional
     public boolean closeContactMsg(Long id, String status) {
-        Contact contact = repository.findById(id).orElse(null);
-        if (contact == null) {
-            return false;
-        } else {
-            contact.setStatus(status);
-            repository.save(contact);
-        }
-        return true;
+        int result = repository.updateStatusById(status,id, ApplicationUtility.getLoggedInUser());
+       return result>0;
     }
 }
